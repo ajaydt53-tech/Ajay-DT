@@ -1,0 +1,6 @@
+{
+  "name": "Ajay Hotel — Kyathsandra",
+  "description": "Table reservation and evening dinner booking for Ajay Hotel, a welcoming Veg & Non-Veg family restaurant in Kyathsandra, Tumakuru, Karnataka. Served daily from 7:00 PM to 10:00 PM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
